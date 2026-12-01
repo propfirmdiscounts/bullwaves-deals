@@ -1,11 +1,11 @@
 # Bullwaves Prime Discount Code, Deals History & Dataset
 
-As of November 2026, the verified Bullwaves Prime discount code is PFD — 10% OFF, which can be applied on the checkout page anytime. The newest is "60% Off Plus BOGO After Payout".
+As of December 2026, the verified Bullwaves Prime discount code is PFD — 10% OFF, which can be applied on the checkout page anytime. The newest is "65% Off Every Challenge Plus PS5 Draw Entry".
 
 - Code: PFD
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-11-16
+- Last deal published: 2026-11-30
 - Trustpilot: [3.5/5 (650 reviews)](https://www.trustpilot.com/review/bullwaves.com)
 - GitHub repository: [Bullwaves Prime Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/bullwaves-deals)
 - Activate: [Activate Bullwaves Prime Discount Code](https://propfirmdiscount.com/go/bullwaves)
@@ -13,15 +13,15 @@ As of November 2026, the verified Bullwaves Prime discount code is PFD — 10% O
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Bullwaves Prime API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Bullwaves Prime deal: 60% Off Plus BOGO After Payout
+## Latest Bullwaves Prime deal: 65% Off Every Challenge Plus PS5 Draw Entry
 
-- Published: 2026-11-16
-- Offer ends: 2026-11-30
-- Offer: 60% off
-- Event: Black Friday
-- Scope: Everything
+- Published: 2026-11-30
+- Offer ends: 2026-11-30 19:00
+- Offer: 65% off
+- Event: Cyber Monday
+- Scope: Every Challenge (Plus Guaranteed Entry To The Ps5 + Gta Vi Draw With Every Purchase)
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [Bullwaves Prime Deal Page](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-black-friday-go-big-60-off/)
+- Deal page: [Bullwaves Prime Deal Page](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-cyber-monday-65-off-every-challenge/)
 
 ## Bullwaves Prime Discount Code & Deals History FAQ
 
@@ -35,18 +35,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Bullwaves Prime deal?**
 
-**60% Off Plus BOGO After Payout** — published 2026-11-16. Offer ends: 2026-11-30. The offer is 60% off.
+**65% Off Every Challenge Plus PS5 Draw Entry** — published 2026-11-30. Offer ends: 2026-11-30 19:00. The offer is 65% off.
 
 ---
 
 ## Bullwaves Prime Deals History
 
-Total deals tracked: **24**
+Total deals tracked: **25**
 
-### 2026 (15 deals)
+### 2026 (16 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-11-30 | Bullwaves Prime: 65% Off Every Challenge Plus PS5 Draw Entry | 65% off | 2026-11-30 19:00 | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-cyber-monday-65-off-every-challenge/) |
 | 2026-11-16 | Bullwaves Prime: 60% Off Plus BOGO After Payout | 60% off | 2026-11-30 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-black-friday-go-big-60-off/) |
 | 2026-11-12 | Bullwaves Prime: 65% Off Everything - Early Bird | 65% off | 2026-11-15 18:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-65-off-everything-black-friday/) |
 | 2026-10-23 | Bullwaves Prime: 35% Off All Prime Challenges for Halloween | 35% off | 2026-10-31 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-35-off-all-prime-challenges-halloween/) |
