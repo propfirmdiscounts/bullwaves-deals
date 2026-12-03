@@ -5,7 +5,7 @@ As of December 2026, the verified Bullwaves Prime discount code is PFD — 10% O
 - Code: PFD
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-11-30
+- Last deal published: 2026-12-01
 - Trustpilot: [3.5/5 (650 reviews)](https://www.trustpilot.com/review/bullwaves.com)
 - GitHub repository: [Bullwaves Prime Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/bullwaves-deals)
 - Activate: [Activate Bullwaves Prime Discount Code](https://propfirmdiscount.com/go/bullwaves)
