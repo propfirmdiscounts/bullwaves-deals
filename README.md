@@ -2,6 +2,10 @@
 
 As of December 2026, the verified Bullwaves Prime discount code is PFD — 10% OFF, which can be applied on the checkout page anytime. The newest is "30% Off All Accounts in the Christmas Sale".
 
+> Choosing between a one-phase and two-phase evaluation is the central question at Bullwaves Prime, and this profile lays out company information, contact details, trader reviews and official regular one-time Forex/CFD fees by account type and size. Both the 1 Step and 2 Step challenges also cover indices, commodities and crypto, with profit target, drawdown, minimum trading days, consistency and payout rules per plan. Current deals and discount codes are listed on the separate Bullwaves Prime deals page.
+>
+> — Bullwaves Prime, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/bullwaves.com)
+
 - Code: PFD
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
