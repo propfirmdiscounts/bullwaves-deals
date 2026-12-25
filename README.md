@@ -20,7 +20,7 @@ As of December 2026, the verified Bullwaves Prime discount code is PFD — 10% O
 ## Latest Bullwaves Prime deal: Christmas 70% Off Challenges From $25K to $400K
 
 - Published: 2026-12-24
-- Offer ends: 2026-12-25 08:59
+- Offer ends: 2026-12-25 08:59 (ended)
 - Offer: 70% off
 - Event: Christmas
 - Scope: $25K To $400K Challenges, Free Retry, 90% Profit Split, 20 Spots, Maximum 3 Per Trader, Christmas
@@ -39,7 +39,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Bullwaves Prime deal?**
 
-**Christmas 70% Off Challenges From $25K to $400K** — published 2026-12-24. Offer ends: 2026-12-25 08:59. The offer is 70% off.
+**Christmas 70% Off Challenges From $25K to $400K** — published 2026-12-24. Offer ends: 2026-12-25 08:59 (ended). The offer is 70% off.
 
 ---
 
@@ -51,7 +51,7 @@ Total deals tracked: **28**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-24 | Bullwaves Prime: Christmas 70% Off Challenges From $25K to $400K | 70% off | 2026-12-25 08:59 | Christmas | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-70-off-free-retry/) |
+| 2026-12-24 | Bullwaves Prime: Christmas 70% Off Challenges From $25K to $400K | 70% off | 2026-12-25 08:59 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-70-off-free-retry/) |
 | 2026-12-22 | Bullwaves Prime: Christmas Day 10 40% Off Entry | 40% off | 2026-12-23 08:59 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-40-off-free-second-account/) |
 | 2026-12-01 | Bullwaves Prime: 30% Off All Accounts in the Christmas Sale | 30% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-sale-30-off-all-accounts/) |
 | 2026-11-30 | Bullwaves Prime: 65% Off Every Challenge Plus PS5 Draw Entry | 65% off | 2026-11-30 19:00 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-cyber-monday-65-off-every-challenge/) |
