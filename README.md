@@ -1,6 +1,6 @@
 # Bullwaves Prime Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Bullwaves Prime discount code is PFD — 10% OFF, which can be applied on the checkout page anytime. The newest is "Christmas Day 10 40% Off Entry".
+As of December 2026, the verified Bullwaves Prime discount code is PFD — 10% OFF, which can be applied on the checkout page anytime. The newest is "Christmas 70% Off Challenges From $25K to $400K".
 
 > Choosing between a one-phase and two-phase evaluation is the central question at Bullwaves Prime, and this profile lays out company information, contact details, trader reviews and official regular one-time Forex/CFD fees by account type and size. Both the 1 Step and 2 Step challenges also cover indices, commodities and crypto, with profit target, drawdown, minimum trading days, consistency and payout rules per plan. Current deals and discount codes are listed on the separate Bullwaves Prime deals page.
 >
@@ -9,7 +9,7 @@ As of December 2026, the verified Bullwaves Prime discount code is PFD — 10% O
 - Code: PFD
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-22
+- Last deal published: 2026-12-24
 - Trustpilot: [3.5/5 (646 reviews)](https://www.trustpilot.com/review/bullwaves.com)
 - GitHub repository: [Bullwaves Prime Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/bullwaves-deals)
 - Activate: [Activate Bullwaves Prime Discount Code](https://propfirmdiscount.com/go/bullwaves)
@@ -17,15 +17,15 @@ As of December 2026, the verified Bullwaves Prime discount code is PFD — 10% O
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Bullwaves Prime API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Bullwaves Prime deal: Christmas Day 10 40% Off Entry
+## Latest Bullwaves Prime deal: Christmas 70% Off Challenges From $25K to $400K
 
-- Published: 2026-12-22
-- Offer ends: 2026-12-23 08:59 (ended)
-- Offer: 40% off
+- Published: 2026-12-24
+- Offer ends: 2026-12-25 08:59
+- Offer: 70% off
 - Event: Christmas
-- Scope: Challenge Entry, Christmas Day 10 Double Up
+- Scope: $25K To $400K Challenges, Free Retry, 90% Profit Split, 20 Spots, Maximum 3 Per Trader, Christmas
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [Bullwaves Prime Deal Page](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-40-off-free-second-account/)
+- Deal page: [Bullwaves Prime Deal Page](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-70-off-free-retry/)
 
 ## Bullwaves Prime Discount Code & Deals History FAQ
 
@@ -39,18 +39,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Bullwaves Prime deal?**
 
-**Christmas Day 10 40% Off Entry** — published 2026-12-22. Offer ends: 2026-12-23 08:59 (ended). The offer is 40% off.
+**Christmas 70% Off Challenges From $25K to $400K** — published 2026-12-24. Offer ends: 2026-12-25 08:59. The offer is 70% off.
 
 ---
 
 ## Bullwaves Prime Deals History
 
-Total deals tracked: **27**
+Total deals tracked: **28**
 
-### 2026 (18 deals)
+### 2026 (19 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-24 | Bullwaves Prime: Christmas 70% Off Challenges From $25K to $400K | 70% off | 2026-12-25 08:59 | Christmas | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-70-off-free-retry/) |
 | 2026-12-22 | Bullwaves Prime: Christmas Day 10 40% Off Entry | 40% off | 2026-12-23 08:59 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-40-off-free-second-account/) |
 | 2026-12-01 | Bullwaves Prime: 30% Off All Accounts in the Christmas Sale | 30% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-christmas-sale-30-off-all-accounts/) |
 | 2026-11-30 | Bullwaves Prime: 65% Off Every Challenge Plus PS5 Draw Entry | 65% off | 2026-11-30 19:00 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-cyber-monday-65-off-every-challenge/) |
